@@ -1,0 +1,16 @@
+logs/
+cache_scaling/
+models/
+runs/
+__pycache__/
+*.png
+*.txt
+!requirements.txt
+*.csv
+*.jsonl
+.vscode/
+figures/
+/*.json
+*.html
+.claude/
+*.bak

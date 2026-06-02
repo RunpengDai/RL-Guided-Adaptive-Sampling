@@ -1,0 +1,17 @@
+# Core: RL controller (training / evaluation / plotting)
+gymnasium
+stable-baselines3
+numpy
+scipy
+matplotlib
+tqdm
+adjustText        # optional: repelled labels on the scaling plots
+
+# Data pipeline: sample generation + answer refinement
+transformers
+datasets
+# openai            # API-based generation (data/run_inference_api.sh)
+# vllm            # local GPU generation (data/run_inference.sh); install to match your CUDA
+
+# Optional
+wandb             # training-metric logging (train.py --use_wandb)
